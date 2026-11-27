@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Statistics of Indonesia</title>
+<meta name="description" content="Population, economy, prices, work and welfare: the headline statistics of Indonesia in one place.">
+<meta name="theme-color" content="#0a5c52">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="brand-mark">N</span> NusaStat <span class="brand-sub">Statistics of Indonesia</span></a>
+  <nav aria-label="Sections">
+    <a data-route="/" href="#/">Dashboard</a>
+    <a data-route="/penduduk" href="#/penduduk">Population</a>
+    <a data-route="/ekonomi" href="#/ekonomi">Economy</a>
+    <a data-route="/sosial" href="#/sosial">People</a>
+  </nav>
+</header>
+<main id="view"></main>
+<footer>
+  <p>NusaStat is an independent statistics site. Figures are compiled from public releases
+  (BPS, Bank Indonesia, World Bank) and rounded; see each page's note. No data leaves your
+  browser — this site makes no network request.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
